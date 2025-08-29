@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e88e5, #0d47a1);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    animation: fadeIn 0.8s ease;
+}
+
+h1 {
+    text-align: center;
+    color: #1565c0;
+    margin-bottom: 25px;
+    font-weight: 600;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#tarefa {
+    flex: 1;
+    padding: 14px;
+    border: 2px solid #bbdefb;
+    border-radius: 6px 0 0 6px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+#tarefa:focus {
+    outline: none;
+    border-color: #64b5f6;
+    box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.2);
+}
+
+button {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+#adicionar {
+    border-radius: 0 6px 6px 0;
+    background-color: #2196f3;
+}
+
+#adicionar:hover {
+    background-color: #0d47a1;
+    transform: translateY(-2px);
+}
+
+#remover-tudo {
+    border-radius: 6px;
+    background-color: #f44336;
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+}
+
+#remover-tudo:hover {
+    background-color: #c62828;
+    transform: translateY(-2px);
+}
+
+ul {
+    list-style-type: none;
+    margin-top: 20px;
+}
+
+li {
+    background-color: #e3f2fd;
+    margin-bottom: 12px;
+    padding: 15px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: slideIn 0.4s ease;
+    transition: all 0.3s;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+li:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+li.concluida {
+    background-color: #c8e6c9;
+}
+
+li.concluida .texto-tarefa {
+    text-decoration: line-through;
+    color: #2e7d32;
+}
+
+.remover-tarefa {
+    background-color: #ff7043;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: background-color 0.3s;
+}
+
+.remover-tarefa:hover {
+    background-color: #e64a19;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #757575;
+    font-size: 14px;
+}
